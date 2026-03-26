@@ -1,0 +1,18 @@
+{
+  "name": "planner",
+  "version": "1.0.0",
+  "description": "Interactive AI planning tool — collaborate with AI to build Jira stories",
+  "main": "planner.js",
+  "scripts": {
+    "start":     "node planner.js",
+    "decompose": "node planner.js --decompose"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "chalk":          "^5.3.0",
+    "node-fetch":     "^3.3.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
